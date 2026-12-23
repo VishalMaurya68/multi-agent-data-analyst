@@ -1,4 +1,10 @@
-
+﻿fastapi
 uvicorn
 python-multipart
+pandas
 openpyxl
+pydantic
+python-dotenv
+langchain
+langchain-google-genai
+google-generativeai
