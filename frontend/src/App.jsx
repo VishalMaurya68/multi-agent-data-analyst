@@ -3,7 +3,7 @@ import axios from "axios";
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGrid } from "recharts";
 import { Upload, Send, Database, Sparkles, Loader2 } from "lucide-react";
 
-const API_URL = import.meta.env.VITE_API_URL || "http://127.0.0.1:8000";
+const API_URL = import.meta.env.VITE_API_URL || "https://multi-agent-data-analyst-fmca.onrender.com";
 
 export default function App() {
   const [file, setFile] = useState(null);
@@ -200,19 +200,7 @@ const handleUpload = async () => {
                   </table>
                 </div>
               )}
-              {msg.chart && (
-                <div style={{ marginTop: "10px" }}>
-                  <ResponsiveContainer width="100%" height={300}>
-                    <BarChart data={msg.chart.rows}>
-                      <CartesianGrid strokeDasharray="3 3" />
-                      <XAxis dataKey={msg.chart.xKey} />
-                      <YAxis />
-                      <Tooltip />
-                      <Bar dataKey={msg.chart.yKey} fill="#38bdf8" />
-                    </BarChart>
-                  </ResponsiveContainer>
-                </div>
-              )}
+              
             </div>
           ))}
           {loading && <p style={{ color: "#6b7280", fontSize: "14px" }}>AI Agent SQL query run kar raha hai...</p>}
